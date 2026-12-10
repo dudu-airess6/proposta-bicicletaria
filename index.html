@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça a bicicletaria, veja os serviços e encontre formas de entrar em contato."
+    />
+    <meta name="theme-color" content="#f5f6f8" />
+    <title>Bicicletaria — sua próxima pedalada começa aqui</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-library" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-down-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m7 7 10 10" />
+        <path d="M17 7v10H7" />
+      </symbol>
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m12 19-7-7 7-7" />
+        <path d="M19 12H5" />
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14" />
+        <path d="m12 5 7 7-7 7" />
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </symbol>
+      <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 7h10v10" />
+        <path d="M7 17 17 7" />
+      </symbol>
+      <symbol id="icon-clock-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6h4" />
+      </symbol>
+      <symbol id="icon-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+      </symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="18" cy="6" r=".5" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5h16" />
+        <path d="M4 12h16" />
+        <path d="M4 19h16" />
+      </symbol>
+      <symbol id="icon-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+      </symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.803.397" />
+      </symbol>
+      <symbol id="icon-settings-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 17H5" />
+        <path d="M19 7h-9" />
+        <circle cx="17" cy="17" r="3" />
+        <circle cx="7" cy="7" r="3" />
+      </symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+      </symbol>
+      <symbol id="icon-shopping-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 10a4 4 0 0 1-8 0" />
+        <path d="M3.103 6.034h17.794" />
+        <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" />
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" />
+      </symbol>
+      <symbol id="icon-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+      </symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </symbol>
+    </svg>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Bicicletaria, início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="10" cy="27" r="7" />
+            <circle cx="30" cy="27" r="7" />
+            <path d="m10 27 7-13 7 13H10Zm7-13h6m-2 0 9 13M14 14h-4" />
+          </svg>
+        </span>
+        <span class="brand-name">BICICLETARIA<span>.</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio">A bicicletaria</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="button button-dark header-cta" href="https://wa.me/SEU_NUMERO_AQUI" aria-label="Chamar no WhatsApp">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+        <span class="header-cta-label">WhatsApp</span>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+      </a>
+      <button class="theme-toggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+        <svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg>
+        <svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="#icon-sun"></use></svg>
+      </button>
+      <button
+        class="mobile-menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-controls="mobile-navigation"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <use href="#icon-menu"></use>
+        </svg>
+      </button>
+      <dialog class="mobile-menu" id="mobile-navigation" aria-labelledby="mobile-menu-title">
+        <div class="mobile-menu-heading">
+          <span id="mobile-menu-title">Navegação</span>
+          <button class="mobile-menu-close" type="button" aria-label="Fechar menu">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-x"></use></svg>
+          </button>
+        </div>
+        <nav aria-label="Navegação principal">
+          <a href="#inicio">A bicicletaria</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#avaliacoes">Avaliações</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="button button-dark mobile-menu-cta" href="https://wa.me/SEU_NUMERO_AQUI">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+          Chamar no WhatsApp
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+        </a>
+      </dialog>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" tabindex="-1">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> BICICLETAS • MONTAGEM • PEDAL</p>
+          <h1>Sua próxima pedalada <span>começa aqui.</span></h1>
+          <p class="hero-description">
+            Clientes destacam o atendimento atencioso, a confiança no trabalho de mecânica e a qualidade dos serviços — de uma bike bem montada aos cuidados de manutenção.
+          </p>
+          <a class="button button-dark" href="#servicos">
+            Conheça os serviços
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-down-right"></use></svg>
+          </a>
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true">
+              <svg class="icon"><use href="#icon-star"></use></svg>
+            </span>
+            <span>Um lugar para quem gosta de pedalar.</span>
+          </div>
+        </div>
+
+        <figure class="hero-art">
+          <img
+            class="hero-image"
+            src="assets/images/orbea-alma-29er-h50.jpg"
+            alt="Mountain bike aro 29 Orbea Alma, preta e vermelha, vista de perfil."
+            width="1280"
+            height="848"
+            fetchpriority="high"
+          >
+          <figcaption class="illustration-caption">
+            Imagem ilustrativa: “Orbea Alma 29er H50”, por
+            <a href="https://www.flickr.com/people/29558127@N06/" target="_blank" rel="noopener noreferrer">Glory Cycles</a>,
+            via <a href="https://commons.wikimedia.org/wiki/File:Orbea_Alma_29er_H50.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
+            (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>).
+            Versão redimensionada para o site; modelo e cores não representam o estoque da loja.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="services-section" id="servicos" tabindex="-1">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CUIDADO PARA SUA BIKE</p>
+            <h2>Cuidados e soluções para sua bike.</h2>
+          </div>
+          <p class="section-aside">Conheça os cuidados e as opções para preparar, manter e equipar sua bicicleta.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="icon"><use href="#icon-wrench"></use></svg>
+            </span>
+            <span class="service-number">01</span>
+            <h3>Montagem e ajustes</h3>
+            <p>Montagem cuidadosa e ajustes para deixar sua bike pronta para o próximo pedal. Precisa escolher um modelo ou acessório? Tire suas dúvidas com a equipe.</p>
+            <ul class="service-highlights" aria-label="Destaques do serviço">
+              <li>Montagem</li>
+              <li>Ajustes</li>
+              <li>Orientação na escolha</li>
+            </ul>
+            <a
+              class="service-cta"
+              href="https://wa.me/SEU_NUMERO_AQUI?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20montagem%20e%20ajustes%20de%20uma%20bicicleta.%20O%20modelo%20%C3%A9%3A%20"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              Pedir orçamento
+              <svg class="icon service-cta-arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="icon"><use href="#icon-settings-2"></use></svg>
+            </span>
+            <span class="service-number">02</span>
+            <h3>Mecânica e manutenção</h3>
+            <p>Da limpeza geral à troca do fluido de freio, cuide da sua bicicleta com serviços de mecânica e manutenção. Converse com a equipe sobre o cuidado ideal para sua bike.</p>
+            <ul class="service-highlights" aria-label="Serviços de mecânica">
+              <li>Limpeza geral</li>
+              <li>Mecânica</li>
+              <li>Freios</li>
+            </ul>
+            <a
+              class="service-cta"
+              href="https://wa.me/SEU_NUMERO_AQUI?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20um%20or%C3%A7amento%20para%20manuten%C3%A7%C3%A3o%20da%20minha%20bicicleta.%20O%20servi%C3%A7o%20ou%20problema%20%C3%A9%3A%20"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              Consultar manutenção
+              <svg class="icon service-cta-arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="icon"><use href="#icon-shopping-bag"></use></svg>
+            </span>
+            <span class="service-number">03</span>
+            <h3>Bikes, peças e acessórios</h3>
+            <p>Bikes, peças e acessórios para diferentes necessidades, com variedade, qualidade e preços competitivos. Consulte a disponibilidade de modelos e itens antes de visitar.</p>
+            <ul class="service-highlights" aria-label="Opções disponíveis">
+              <li>Bikes</li>
+              <li>Peças</li>
+              <li>Acessórios</li>
+            </ul>
+            <a
+              class="service-cta"
+              href="https://wa.me/SEU_NUMERO_AQUI?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20disponibilidade%20e%20valores%20de%20uma%20bike%2C%20pe%C3%A7a%20ou%20acess%C3%B3rio.%20O%20item%20%C3%A9%3A%20"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              Consultar disponibilidade
+              <svg class="icon service-cta-arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+          </article>
+        </div>
+        <div class="service-process" aria-labelledby="service-process-title">
+          <div class="service-process-intro">
+            <p class="eyebrow">COMO FUNCIONA</p>
+            <h3 id="service-process-title">Do contato ao próximo pedal.</h3>
+            <p>Três passos para cuidar da sua bike.</p>
+          </div>
+          <ol class="service-process-steps">
+            <li>
+              <span class="service-process-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-wrench"></use></svg>
+                <span class="service-process-number">01</span>
+              </span>
+              <div class="service-process-copy">
+                <h4>Escolha um serviço</h4>
+                <p>Veja as opções disponíveis.</p>
+              </div>
+            </li>
+            <li>
+              <span class="service-process-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-whatsapp"></use></svg>
+                <span class="service-process-number">02</span>
+              </span>
+              <div class="service-process-copy">
+                <h4>Inicie a conversa</h4>
+                <p>A mensagem já inclui o assunto.</p>
+              </div>
+            </li>
+            <li>
+              <span class="service-process-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-message-circle"></use></svg>
+                <span class="service-process-number">03</span>
+              </span>
+              <div class="service-process-copy">
+                <h4>Combine os detalhes</h4>
+                <p>Tire dúvidas sobre valores e prazos.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="reviews-section" id="avaliacoes" tabindex="-1" aria-labelledby="reviews-title">
+        <div class="reviews-header">
+          <div class="reviews-intro">
+            <p class="eyebrow">AVALIAÇÕES NO GOOGLE</p>
+            <h2 id="reviews-title">Quem já pedalou com a gente conta como foi.</h2>
+            <p class="reviews-copy">Atendimento, confiança e boas histórias direto de quem conhece a loja.</p>
+          </div>
+          <div class="review-summary" aria-label="Nota média 4,9 de 5, com 18 avaliações no Google">
+            <span class="review-summary-star" aria-hidden="true">
+              <svg class="icon"><use href="#icon-star"></use></svg>
+            </span>
+            <span class="review-score">4,9</span>
+            <span class="review-summary-detail">de 5<br />18 avaliações no Google</span>
+          </div>
+        </div>
+
+        <div class="reviews-carousel" role="region" aria-roledescription="carrossel" aria-label="Avaliações de clientes">
+          <p class="visually-hidden" id="reviews-carousel-help">Use as setas do teclado, os controles ou deslize para navegar pelas avaliações.</p>
+          <div class="review-track" id="review-track" tabindex="0" aria-describedby="reviews-carousel-help">
+            <article class="review-card" role="group" aria-roledescription="avaliação" aria-label="1 de 3">
+              <div class="review-card-header">
+                <span class="review-avatar" aria-hidden="true">EC</span>
+                <div class="review-author">
+                  <p class="review-author-name">E. C.</p>
+                  <p class="review-source">Avaliação no Google</p>
+                </div>
+                <span class="review-rating" aria-label="5 de 5 estrelas">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  5,0
+                </span>
+              </div>
+              <blockquote class="review-quote">
+                Excelente atendimento! Vendedor foi super paciente, tirou todas as minhas dúvidas sobre o modelo e acessórios. Entrega rápida, produto bem montado e ajustado. Com certeza recomendo!
+              </blockquote>
+            </article>
+
+            <article class="review-card" role="group" aria-roledescription="avaliação" aria-label="2 de 3">
+              <div class="review-card-header">
+                <span class="review-avatar" aria-hidden="true">HS</span>
+                <div class="review-author">
+                  <p class="review-author-name">H. S.</p>
+                  <p class="review-source">Avaliação no Google</p>
+                </div>
+                <span class="review-rating" aria-label="5 de 5 estrelas">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  5,0
+                </span>
+              </div>
+              <blockquote class="review-quote">
+                muito bom, super recomendo, material de boa qualidade e profissionalismo!!
+              </blockquote>
+            </article>
+
+            <article class="review-card" role="group" aria-roledescription="avaliação" aria-label="3 de 3">
+              <div class="review-card-header">
+                <span class="review-avatar" aria-hidden="true">YN</span>
+                <div class="review-author">
+                  <p class="review-author-name">Y. N.</p>
+                  <p class="review-source">Avaliação no Google</p>
+                </div>
+                <span class="review-rating" aria-label="5 de 5 estrelas">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  5,0
+                </span>
+              </div>
+              <blockquote class="review-quote">
+                Profissional de minha total confiança! Não conheço alguém que entenda mais de bike do que esse cara.
+              </blockquote>
+            </article>
+          </div>
+          <div class="review-carousel-controls" role="group" aria-label="Controles das avaliações">
+            <button class="review-carousel-arrow" type="button" data-review-direction="-1" aria-label="Avaliação anterior" aria-controls="review-track">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-left"></use></svg>
+            </button>
+            <div class="review-carousel-pagination" role="group" aria-label="Escolher avaliação">
+              <button class="review-carousel-dot" type="button" aria-label="Mostrar avaliação 1" aria-controls="review-track" aria-current="true"></button>
+              <button class="review-carousel-dot" type="button" aria-label="Mostrar avaliação 2" aria-controls="review-track"></button>
+              <button class="review-carousel-dot" type="button" aria-label="Mostrar avaliação 3" aria-controls="review-track"></button>
+            </div>
+            <p class="review-carousel-position" aria-live="polite" aria-atomic="true">1 de 3</p>
+            <button class="review-carousel-arrow" type="button" data-review-direction="1" aria-label="Próxima avaliação" aria-controls="review-track">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="reviews-takeaway">
+          Das 18 avaliações no Google, 15 têm comentários. Neles, clientes ressaltam atendimento atencioso, profissionalismo, confiança na mecânica, qualidade dos serviços e preços justos.
+        </p>
+
+        <div class="reviews-actions">
+          <a
+            class="button button-light review-write-cta"
+            href="https://search.google.com/local/writereview?placeid=ChIJ6SDMGimxGgcRLbBibqYcGNc"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Avaliar no Google
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+          <a
+            class="button reviews-cta"
+            href="https://www.google.com/maps/place/Stherel+Bikes/@-10.9706431,-37.0699597,17z/data=!3m1!4b1!4m6!3m5!1s0x71ab1291acc20e9:0xd7181ca66e62b02d!8m2!3d-10.9706484!4d-37.0673848!16s%2Fg%2F11rcnnhd70"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver todas as avaliações
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contato" tabindex="-1">
+        <div class="contact-copy">
+          <p class="eyebrow">FALE COM A BICICLETARIA</p>
+          <h2>Vamos preparar sua próxima pedalada?</h2>
+          <p class="contact-description">Chame no WhatsApp, acompanhe a bicicletaria no Instagram ou consulte a localização para planejar sua visita.</p>
+          <div class="visit-info">
+            <h3>Planeje sua visita</h3>
+            <div class="visit-details">
+              <div class="visit-detail" role="group" tabindex="0" aria-labelledby="visit-address-label">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-map-pin"></use></svg>
+                <div>
+                  <p class="visit-label" id="visit-address-label">Endereço de referência</p>
+                  <address>Av. Josino José de Almeida, 628<br />Farolândia, Aracaju - SE</address>
+                </div>
+              </div>
+              <div class="visit-detail" role="group" tabindex="0" aria-labelledby="visit-hours-label">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-clock-3"></use></svg>
+                <div>
+                  <p class="visit-label" id="visit-hours-label">Horário de referência</p>
+                  <p>Segunda a sábado, 08h–18h<br />Domingo, fechado</p>
+                </div>
+              </div>
+            </div>
+            <p class="visit-note">Dados demonstrativos consultados no perfil público; confirmar com a loja antes da divulgação.</p>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-light" href="https://wa.me/SEU_NUMERO_AQUI">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+            Chamar no WhatsApp
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+          <a
+            class="button button-outline"
+            href="https://www.instagram.com/stherelbikes/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-instagram"></use></svg>
+            Acompanhe no Instagram
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+          <a
+            class="button button-outline"
+            href="https://maps.app.goo.gl/vigypu1DWooU3tju7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-map-pin"></use></svg>
+            Ver como chegar
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+        <div class="closing-lines" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="10" cy="27" r="7" />
+            <circle cx="30" cy="27" r="7" />
+            <path d="m10 27 7-13 7 13H10Zm7-13h6m-2 0 9 13M14 14h-4" />
+          </svg>
+        </span>
+        <span class="brand-name">BICICLETARIA<span>.</span></span>
+      </a>
+      <p>Feito para quem gosta de pedalar.</p>
+      <a class="back-to-top" href="#inicio">
+        Voltar ao topo
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg>
+      </a>
+    </footer>
+  </body>
+</html>

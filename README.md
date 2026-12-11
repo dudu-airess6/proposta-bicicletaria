@@ -1,39 +1,32 @@
-# Proposta de landing page para bicicletaria
+# STHEREL BIKES
 
-Uma página responsiva para apresentar a bicicletaria, acessada pelo link “Conheça a bicicletaria” no Linktree da bio do Instagram. O nome exibido é genérico; a paleta usa preto, azul e amarelo como referência visual, sem usar o nome ou o logo oficial.
+Landing page responsiva da STHEREL BIKES, bicicletaria em Aracaju (SE), construída com HTML, CSS e JavaScript puro.
 
-A navegação por seções vira uma gaveta lateral no mobile, com acesso ao WhatsApp. O `assets/js/script.js` controla a gaveta e atualiza o destaque da seção atual na navbar.
+**Site publicado:** [Acessar a STHEREL BIKES](https://dudu-airess6.github.io/proposta-bicicletaria/)
 
-O controle no cabeçalho alterna entre os temas claro e escuro e salva a preferência neste navegador.
+## Sobre o projeto
 
-## Personalização antes de publicar
+A página apresenta os serviços de montagem e ajustes, mecânica e manutenção, bikes, peças e acessórios. Também reúne links para contato pelo WhatsApp, Instagram, avaliações no Google e localização da loja.
 
-No `index.html`, substitua os links demonstrativos pelos endereços oficiais:
+O site inclui navegação adaptada para dispositivos móveis, carrossel de avaliações e alternância entre temas claro e escuro. As mensagens dos links do WhatsApp são configuradas no HTML e recebem o número definido pela constante `WHATSAPP_NUMBER` em `assets/js/script.js`.
 
-- WhatsApp: troque `SEU_NUMERO_AQUI` pelo número com código do país e DDD, somente números (por exemplo, `5511999999999`).
-- Os botões de serviço abrem mensagens pré-preenchidas de orçamento ou disponibilidade; eles usam o mesmo número demonstrativo e precisam ser atualizados junto com o botão principal.
-- Avaliação: troque `LINK_DE_AVALIACAO_NO_GOOGLE` pelo link direto de avaliação da empresa no Google.
-- Ajuste os textos e serviços para refletir o negócio.
+## Desenvolvimento local
 
-O endereço e os horários exibidos na seção de contato são dados de referência consultados no perfil público e devem ser confirmados com a loja antes de qualquer divulgação. O botão “Ver como chegar” e os botões da seção de avaliações apontam para o perfil no Google Maps e para a tela de avaliação; confirme esses destinos com a loja antes de publicar.
+Abra `index.html` em um navegador. O projeto não requer instalação de dependências nem etapa de build.
 
-Abra `index.html` no navegador para visualizar a proposta. O link de WhatsApp ainda é demonstrativo e precisa ser substituído antes de compartilhar a página com clientes.
+## Estrutura
 
-## Estrutura do projeto
-
-- `index.html`: conteúdo e estrutura da página.
-- `assets/css/style.css`: estilos, tokens visuais e regras responsivas.
-- `assets/js/script.js`: menu mobile e estado da navegação.
+- `index.html`: conteúdo, estrutura semântica e metadados da página.
+- `assets/css/style.css`: identidade visual, componentes e regras responsivas.
+- `assets/js/script.js`: links do WhatsApp, navegação, tema e carrossel de avaliações.
 - `assets/images/`: imagens usadas na página.
 - `assets/icons/LICENSE`: licença dos ícones Lucide incorporados no HTML.
 
-## Foto da bicicleta
+## Imagem do hero
 
-A foto do hero mostra uma Orbea Alma 29er H50 e é usada apenas como referência ilustrativa; o modelo e as cores não representam o estoque da bicicletaria nem indicam parceria com a marca.
+A imagem da bicicleta é ilustrativa; o modelo e as cores não representam o estoque da loja nem indicam parceria com a marca.
 
 - Autor: Glory Cycles
 - Fonte: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orbea_Alma_29er_H50.jpg)
 - Licença: [Creative Commons Attribution 2.0 (CC BY 2.0)](https://creativecommons.org/licenses/by/2.0/)
-- Foi usada uma versão redimensionada da foto; o crédito, a licença e a indicação da alteração aparecem na legenda do hero.
-
-Fotos de lojas ou fabricantes não devem ser copiadas sem autorização ou uma licença de uso adequada.
+- A versão redimensionada e os créditos estão indicados na página.

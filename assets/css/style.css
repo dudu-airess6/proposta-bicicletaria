@@ -32,7 +32,7 @@
   --paper: #111216;
   --ink: #f3f4f6;
   --muted: #b4b6c0;
-  --blue: #9aabff;
+  --blue: #a2b0ff;
   --surface: #191a20;
   --surface-raised: #202127;
   --surface-soft: #292f4d;
@@ -171,8 +171,8 @@ footer {
 
 .mobile-menu-toggle {
   display: none;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   place-items: center;
   border: 1px solid var(--line);
   border-radius: 5px;
@@ -190,8 +190,8 @@ footer {
 
 .theme-toggle {
   display: grid;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   flex: 0 0 auto;
   place-items: center;
   border: 1px solid var(--line);
@@ -265,8 +265,8 @@ footer {
 
 .mobile-menu-close {
   display: grid;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   place-items: center;
   border: 1px solid var(--line);
   border-radius: 5px;
@@ -331,7 +331,7 @@ body.menu-open {
 }
 
 .header-cta {
-  min-height: 42px;
+  min-height: 44px;
   gap: 12px;
   padding: 0 15px;
   font-size: 12px;
@@ -469,6 +469,20 @@ h1 span {
 }
 
 .illustration-caption a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.image-attribution {
+  margin: 4px 0 0;
+  color: var(--caption);
+  font-size: 9px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.image-attribution a {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -935,7 +949,7 @@ h2 {
 
 .review-carousel-dot {
   display: grid;
-  width: 40px;
+  width: 44px;
   height: 44px;
   place-items: center;
   border: 0;
@@ -1344,12 +1358,12 @@ footer p,
   }
 
   .theme-toggle {
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
   }
 
   .header-cta {
-    min-height: 40px;
+    min-height: 44px;
     gap: 7px;
     margin-left: auto;
     padding: 0 11px;
@@ -1458,12 +1472,12 @@ footer p,
   }
 
   .review-carousel-arrow {
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
   }
 
   .review-carousel-dot {
-    width: 34px;
+    width: 44px;
   }
 
   .reviews-actions {
@@ -1518,13 +1532,13 @@ footer p,
   }
 
   .mobile-menu-toggle {
-    width: 36px;
-    height: 36px;
+    width: 44px;
+    height: 44px;
   }
 
   .theme-toggle {
-    width: 36px;
-    height: 36px;
+    width: 44px;
+    height: 44px;
   }
 
   .topbar {
@@ -1550,7 +1564,7 @@ footer p,
   }
 
   .header-cta {
-    min-height: 36px;
+    min-height: 44px;
     gap: 5px;
     padding: 0 8px;
     font-size: 10px;
@@ -1575,11 +1589,19 @@ footer p,
 
   @media (max-width: 360px) {
     .header-cta {
-      width: 36px;
-      min-width: 36px;
+      width: 44px;
+      min-width: 44px;
       justify-content: center;
       gap: 0;
       padding: 0;
+    }
+
+    .reviews-carousel.is-enhanced .review-carousel-controls {
+      gap: 4px;
+    }
+
+    .review-carousel-position {
+      min-width: 30px;
     }
 
     .header-cta-label,

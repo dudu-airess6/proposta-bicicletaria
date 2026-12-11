@@ -1,3 +1,12 @@
+const WHATSAPP_NUMBER = "5579988083405";
+
+document.querySelectorAll("[data-whatsapp-msg]").forEach((link) => {
+  const message = link.dataset.whatsappMsg;
+  link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+});
+
 const themeToggle = document.querySelector(".theme-toggle");
 const themeColorMeta = document.querySelector('meta[name="theme-color"]');
 const applyTheme = (theme) => {
